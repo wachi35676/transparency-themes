@@ -10,9 +10,9 @@
         "background.appearance": "mica_backdrop",
         "background": "#20202033",
         "surface.background": "#00000000",
-        "elevated_surface.background": "#2c2c2cf5",
+        "elevated_surface.background": "#2c2c2c",
         "panel.background": "#00000000",
-        "panel.overlay_background": "#2c2c2cf5",
+        "panel.overlay_background": "#2c2c2c",
         "panel.focused_border": "#60cdff",
         "panel.indent_guide": "#ffffff14",
         "panel.indent_guide_active": "#ffffff2e",
@@ -113,8 +113,33 @@
             "cursor": "#6fe3c8",
             "background": "#6fe3c8",
             "selection": "#6fe3c83d"
+          },
+          {
+            "cursor": "#c4a7ff",
+            "background": "#c4a7ff",
+            "selection": "#c4a7ff3d"
+          },
+          {
+            "cursor": "#fce100",
+            "background": "#fce100",
+            "selection": "#fce1003d"
+          },
+          {
+            "cursor": "#ff99a4",
+            "background": "#ff99a4",
+            "selection": "#ff99a43d"
           }
         ],
+        "accents": [
+          "#60cdff",
+          "#c4a7ff",
+          "#f28fad",
+          "#ffb86b",
+          "#6fe3c8",
+          "#a8e07a"
+        ],
+        "version_control.conflict_marker.ours": "#6ccb5f26",
+        "version_control.conflict_marker.theirs": "#60cdff26",
         "syntax": {
           "attribute": {
             "color": "#c4a7ff"
@@ -123,12 +148,10 @@
             "color": "#ffb86b"
           },
           "comment": {
-            "color": "#ffffff73",
-            "font_style": "italic"
+            "color": "#8a8f98"
           },
           "comment.doc": {
-            "color": "#ffffff73",
-            "font_style": "italic"
+            "color": "#8a8f98"
           },
           "constant": {
             "color": "#ffb86b"
@@ -252,6 +275,22 @@
             "color": "#6fe3c8"
           }
         },
+        "vim.normal.background": "#60cdff",
+        "vim.normal.foreground": "#000000e6",
+        "vim.helix_normal.background": "#60cdff",
+        "vim.helix_normal.foreground": "#000000e6",
+        "vim.insert.background": "#6ccb5f",
+        "vim.insert.foreground": "#000000e6",
+        "vim.replace.background": "#ff99a4",
+        "vim.replace.foreground": "#000000e6",
+        "vim.visual.background": "#f28fad",
+        "vim.visual.foreground": "#000000e6",
+        "vim.visual_line.background": "#f28fad",
+        "vim.visual_line.foreground": "#000000e6",
+        "vim.visual_block.background": "#f28fad",
+        "vim.visual_block.foreground": "#000000e6",
+        "vim.helix_select.background": "#f28fad",
+        "vim.helix_select.foreground": "#000000e6",
         "terminal.ansi.black": "#3b3b3b",
         "terminal.ansi.dim_black": "#3b3b3b",
         "terminal.ansi.red": "#ff8a8a",
@@ -333,9 +372,9 @@
         "background.appearance": "mica_backdrop",
         "background": "#f3f3f340",
         "surface.background": "#00000000",
-        "elevated_surface.background": "#f9f9f9f5",
+        "elevated_surface.background": "#f9f9f9",
         "panel.background": "#00000000",
-        "panel.overlay_background": "#f9f9f9f5",
+        "panel.overlay_background": "#f9f9f9",
         "panel.focused_border": "#005fb8",
         "panel.indent_guide": "#0000000f",
         "panel.indent_guide_active": "#00000029",
@@ -436,8 +475,33 @@
             "cursor": "#0e7c6b",
             "background": "#0e7c6b",
             "selection": "#0e7c6b3d"
+          },
+          {
+            "cursor": "#7041c2",
+            "background": "#7041c2",
+            "selection": "#7041c23d"
+          },
+          {
+            "cursor": "#9d5d00",
+            "background": "#9d5d00",
+            "selection": "#9d5d003d"
+          },
+          {
+            "cursor": "#c42b1c",
+            "background": "#c42b1c",
+            "selection": "#c42b1c3d"
           }
         ],
+        "accents": [
+          "#005fb8",
+          "#7041c2",
+          "#b4236b",
+          "#a65400",
+          "#0e7c6b",
+          "#3b7d16"
+        ],
+        "version_control.conflict_marker.ours": "#0f7b0f1f",
+        "version_control.conflict_marker.theirs": "#005fb81f",
         "syntax": {
           "attribute": {
             "color": "#7041c2"
@@ -446,12 +510,10 @@
             "color": "#a65400"
           },
           "comment": {
-            "color": "#00000080",
-            "font_style": "italic"
+            "color": "#6b7079"
           },
           "comment.doc": {
-            "color": "#00000080",
-            "font_style": "italic"
+            "color": "#6b7079"
           },
           "constant": {
             "color": "#a65400"
@@ -575,6 +637,22 @@
             "color": "#0e7c6b"
           }
         },
+        "vim.normal.background": "#005fb8",
+        "vim.normal.foreground": "#ffffff",
+        "vim.helix_normal.background": "#005fb8",
+        "vim.helix_normal.foreground": "#ffffff",
+        "vim.insert.background": "#0f7b0f",
+        "vim.insert.foreground": "#ffffff",
+        "vim.replace.background": "#c42b1c",
+        "vim.replace.foreground": "#ffffff",
+        "vim.visual.background": "#b4236b",
+        "vim.visual.foreground": "#ffffff",
+        "vim.visual_line.background": "#b4236b",
+        "vim.visual_line.foreground": "#ffffff",
+        "vim.visual_block.background": "#b4236b",
+        "vim.visual_block.foreground": "#ffffff",
+        "vim.helix_select.background": "#b4236b",
+        "vim.helix_select.foreground": "#ffffff",
         "terminal.ansi.black": "#1f1f1f",
         "terminal.ansi.dim_black": "#1f1f1f",
         "terminal.ansi.red": "#c42b1c",
@@ -656,9 +734,9 @@
         "background.appearance": "mica_alt_backdrop",
         "background": "#20202033",
         "surface.background": "#00000000",
-        "elevated_surface.background": "#2c2c2cf5",
+        "elevated_surface.background": "#2c2c2c",
         "panel.background": "#00000000",
-        "panel.overlay_background": "#2c2c2cf5",
+        "panel.overlay_background": "#2c2c2c",
         "panel.focused_border": "#60cdff",
         "panel.indent_guide": "#ffffff14",
         "panel.indent_guide_active": "#ffffff2e",
@@ -759,8 +837,33 @@
             "cursor": "#6fe3c8",
             "background": "#6fe3c8",
             "selection": "#6fe3c83d"
+          },
+          {
+            "cursor": "#c4a7ff",
+            "background": "#c4a7ff",
+            "selection": "#c4a7ff3d"
+          },
+          {
+            "cursor": "#fce100",
+            "background": "#fce100",
+            "selection": "#fce1003d"
+          },
+          {
+            "cursor": "#ff99a4",
+            "background": "#ff99a4",
+            "selection": "#ff99a43d"
           }
         ],
+        "accents": [
+          "#60cdff",
+          "#c4a7ff",
+          "#f28fad",
+          "#ffb86b",
+          "#6fe3c8",
+          "#a8e07a"
+        ],
+        "version_control.conflict_marker.ours": "#6ccb5f26",
+        "version_control.conflict_marker.theirs": "#60cdff26",
         "syntax": {
           "attribute": {
             "color": "#c4a7ff"
@@ -769,12 +872,10 @@
             "color": "#ffb86b"
           },
           "comment": {
-            "color": "#ffffff73",
-            "font_style": "italic"
+            "color": "#8a8f98"
           },
           "comment.doc": {
-            "color": "#ffffff73",
-            "font_style": "italic"
+            "color": "#8a8f98"
           },
           "constant": {
             "color": "#ffb86b"
@@ -898,6 +999,22 @@
             "color": "#6fe3c8"
           }
         },
+        "vim.normal.background": "#60cdff",
+        "vim.normal.foreground": "#000000e6",
+        "vim.helix_normal.background": "#60cdff",
+        "vim.helix_normal.foreground": "#000000e6",
+        "vim.insert.background": "#6ccb5f",
+        "vim.insert.foreground": "#000000e6",
+        "vim.replace.background": "#ff99a4",
+        "vim.replace.foreground": "#000000e6",
+        "vim.visual.background": "#f28fad",
+        "vim.visual.foreground": "#000000e6",
+        "vim.visual_line.background": "#f28fad",
+        "vim.visual_line.foreground": "#000000e6",
+        "vim.visual_block.background": "#f28fad",
+        "vim.visual_block.foreground": "#000000e6",
+        "vim.helix_select.background": "#f28fad",
+        "vim.helix_select.foreground": "#000000e6",
         "terminal.ansi.black": "#3b3b3b",
         "terminal.ansi.dim_black": "#3b3b3b",
         "terminal.ansi.red": "#ff8a8a",
@@ -979,9 +1096,9 @@
         "background.appearance": "mica_alt_backdrop",
         "background": "#f3f3f340",
         "surface.background": "#00000000",
-        "elevated_surface.background": "#f9f9f9f5",
+        "elevated_surface.background": "#f9f9f9",
         "panel.background": "#00000000",
-        "panel.overlay_background": "#f9f9f9f5",
+        "panel.overlay_background": "#f9f9f9",
         "panel.focused_border": "#005fb8",
         "panel.indent_guide": "#0000000f",
         "panel.indent_guide_active": "#00000029",
@@ -1082,8 +1199,33 @@
             "cursor": "#0e7c6b",
             "background": "#0e7c6b",
             "selection": "#0e7c6b3d"
+          },
+          {
+            "cursor": "#7041c2",
+            "background": "#7041c2",
+            "selection": "#7041c23d"
+          },
+          {
+            "cursor": "#9d5d00",
+            "background": "#9d5d00",
+            "selection": "#9d5d003d"
+          },
+          {
+            "cursor": "#c42b1c",
+            "background": "#c42b1c",
+            "selection": "#c42b1c3d"
           }
         ],
+        "accents": [
+          "#005fb8",
+          "#7041c2",
+          "#b4236b",
+          "#a65400",
+          "#0e7c6b",
+          "#3b7d16"
+        ],
+        "version_control.conflict_marker.ours": "#0f7b0f1f",
+        "version_control.conflict_marker.theirs": "#005fb81f",
         "syntax": {
           "attribute": {
             "color": "#7041c2"
@@ -1092,12 +1234,10 @@
             "color": "#a65400"
           },
           "comment": {
-            "color": "#00000080",
-            "font_style": "italic"
+            "color": "#6b7079"
           },
           "comment.doc": {
-            "color": "#00000080",
-            "font_style": "italic"
+            "color": "#6b7079"
           },
           "constant": {
             "color": "#a65400"
@@ -1221,6 +1361,22 @@
             "color": "#0e7c6b"
           }
         },
+        "vim.normal.background": "#005fb8",
+        "vim.normal.foreground": "#ffffff",
+        "vim.helix_normal.background": "#005fb8",
+        "vim.helix_normal.foreground": "#ffffff",
+        "vim.insert.background": "#0f7b0f",
+        "vim.insert.foreground": "#ffffff",
+        "vim.replace.background": "#c42b1c",
+        "vim.replace.foreground": "#ffffff",
+        "vim.visual.background": "#b4236b",
+        "vim.visual.foreground": "#ffffff",
+        "vim.visual_line.background": "#b4236b",
+        "vim.visual_line.foreground": "#ffffff",
+        "vim.visual_block.background": "#b4236b",
+        "vim.visual_block.foreground": "#ffffff",
+        "vim.helix_select.background": "#b4236b",
+        "vim.helix_select.foreground": "#ffffff",
         "terminal.ansi.black": "#1f1f1f",
         "terminal.ansi.dim_black": "#1f1f1f",
         "terminal.ansi.red": "#c42b1c",
@@ -1302,9 +1458,9 @@
         "background.appearance": "blurred",
         "background": "#2c2c2c8c",
         "surface.background": "#00000000",
-        "elevated_surface.background": "#2c2c2cf5",
+        "elevated_surface.background": "#2c2c2c",
         "panel.background": "#00000000",
-        "panel.overlay_background": "#2c2c2cf5",
+        "panel.overlay_background": "#2c2c2c",
         "panel.focused_border": "#60cdff",
         "panel.indent_guide": "#ffffff14",
         "panel.indent_guide_active": "#ffffff2e",
@@ -1405,8 +1561,33 @@
             "cursor": "#6fe3c8",
             "background": "#6fe3c8",
             "selection": "#6fe3c83d"
+          },
+          {
+            "cursor": "#c4a7ff",
+            "background": "#c4a7ff",
+            "selection": "#c4a7ff3d"
+          },
+          {
+            "cursor": "#fce100",
+            "background": "#fce100",
+            "selection": "#fce1003d"
+          },
+          {
+            "cursor": "#ff99a4",
+            "background": "#ff99a4",
+            "selection": "#ff99a43d"
           }
         ],
+        "accents": [
+          "#60cdff",
+          "#c4a7ff",
+          "#f28fad",
+          "#ffb86b",
+          "#6fe3c8",
+          "#a8e07a"
+        ],
+        "version_control.conflict_marker.ours": "#6ccb5f26",
+        "version_control.conflict_marker.theirs": "#60cdff26",
         "syntax": {
           "attribute": {
             "color": "#c4a7ff"
@@ -1415,12 +1596,10 @@
             "color": "#ffb86b"
           },
           "comment": {
-            "color": "#ffffff73",
-            "font_style": "italic"
+            "color": "#8a8f98"
           },
           "comment.doc": {
-            "color": "#ffffff73",
-            "font_style": "italic"
+            "color": "#8a8f98"
           },
           "constant": {
             "color": "#ffb86b"
@@ -1544,6 +1723,22 @@
             "color": "#6fe3c8"
           }
         },
+        "vim.normal.background": "#60cdff",
+        "vim.normal.foreground": "#000000e6",
+        "vim.helix_normal.background": "#60cdff",
+        "vim.helix_normal.foreground": "#000000e6",
+        "vim.insert.background": "#6ccb5f",
+        "vim.insert.foreground": "#000000e6",
+        "vim.replace.background": "#ff99a4",
+        "vim.replace.foreground": "#000000e6",
+        "vim.visual.background": "#f28fad",
+        "vim.visual.foreground": "#000000e6",
+        "vim.visual_line.background": "#f28fad",
+        "vim.visual_line.foreground": "#000000e6",
+        "vim.visual_block.background": "#f28fad",
+        "vim.visual_block.foreground": "#000000e6",
+        "vim.helix_select.background": "#f28fad",
+        "vim.helix_select.foreground": "#000000e6",
         "terminal.ansi.black": "#3b3b3b",
         "terminal.ansi.dim_black": "#3b3b3b",
         "terminal.ansi.red": "#ff8a8a",
@@ -1625,9 +1820,9 @@
         "background.appearance": "blurred",
         "background": "#fcfcfca6",
         "surface.background": "#00000000",
-        "elevated_surface.background": "#f9f9f9f5",
+        "elevated_surface.background": "#f9f9f9",
         "panel.background": "#00000000",
-        "panel.overlay_background": "#f9f9f9f5",
+        "panel.overlay_background": "#f9f9f9",
         "panel.focused_border": "#005fb8",
         "panel.indent_guide": "#0000000f",
         "panel.indent_guide_active": "#00000029",
@@ -1728,8 +1923,33 @@
             "cursor": "#0e7c6b",
             "background": "#0e7c6b",
             "selection": "#0e7c6b3d"
+          },
+          {
+            "cursor": "#7041c2",
+            "background": "#7041c2",
+            "selection": "#7041c23d"
+          },
+          {
+            "cursor": "#9d5d00",
+            "background": "#9d5d00",
+            "selection": "#9d5d003d"
+          },
+          {
+            "cursor": "#c42b1c",
+            "background": "#c42b1c",
+            "selection": "#c42b1c3d"
           }
         ],
+        "accents": [
+          "#005fb8",
+          "#7041c2",
+          "#b4236b",
+          "#a65400",
+          "#0e7c6b",
+          "#3b7d16"
+        ],
+        "version_control.conflict_marker.ours": "#0f7b0f1f",
+        "version_control.conflict_marker.theirs": "#005fb81f",
         "syntax": {
           "attribute": {
             "color": "#7041c2"
@@ -1738,12 +1958,10 @@
             "color": "#a65400"
           },
           "comment": {
-            "color": "#00000080",
-            "font_style": "italic"
+            "color": "#6b7079"
           },
           "comment.doc": {
-            "color": "#00000080",
-            "font_style": "italic"
+            "color": "#6b7079"
           },
           "constant": {
             "color": "#a65400"
@@ -1867,6 +2085,22 @@
             "color": "#0e7c6b"
           }
         },
+        "vim.normal.background": "#005fb8",
+        "vim.normal.foreground": "#ffffff",
+        "vim.helix_normal.background": "#005fb8",
+        "vim.helix_normal.foreground": "#ffffff",
+        "vim.insert.background": "#0f7b0f",
+        "vim.insert.foreground": "#ffffff",
+        "vim.replace.background": "#c42b1c",
+        "vim.replace.foreground": "#ffffff",
+        "vim.visual.background": "#b4236b",
+        "vim.visual.foreground": "#ffffff",
+        "vim.visual_line.background": "#b4236b",
+        "vim.visual_line.foreground": "#ffffff",
+        "vim.visual_block.background": "#b4236b",
+        "vim.visual_block.foreground": "#ffffff",
+        "vim.helix_select.background": "#b4236b",
+        "vim.helix_select.foreground": "#ffffff",
         "terminal.ansi.black": "#1f1f1f",
         "terminal.ansi.dim_black": "#1f1f1f",
         "terminal.ansi.red": "#c42b1c",
@@ -1948,9 +2182,9 @@
         "background.appearance": "blurred",
         "background": "#1c1e2040",
         "surface.background": "#00000000",
-        "elevated_surface.background": "#2c2c2cf5",
+        "elevated_surface.background": "#2c2c2c",
         "panel.background": "#00000000",
-        "panel.overlay_background": "#2c2c2cf5",
+        "panel.overlay_background": "#2c2c2c",
         "panel.focused_border": "#60cdff",
         "panel.indent_guide": "#ffffff14",
         "panel.indent_guide_active": "#ffffff2e",
@@ -2051,8 +2285,33 @@
             "cursor": "#6fe3c8",
             "background": "#6fe3c8",
             "selection": "#6fe3c83d"
+          },
+          {
+            "cursor": "#c4a7ff",
+            "background": "#c4a7ff",
+            "selection": "#c4a7ff3d"
+          },
+          {
+            "cursor": "#fce100",
+            "background": "#fce100",
+            "selection": "#fce1003d"
+          },
+          {
+            "cursor": "#ff99a4",
+            "background": "#ff99a4",
+            "selection": "#ff99a43d"
           }
         ],
+        "accents": [
+          "#60cdff",
+          "#c4a7ff",
+          "#f28fad",
+          "#ffb86b",
+          "#6fe3c8",
+          "#a8e07a"
+        ],
+        "version_control.conflict_marker.ours": "#6ccb5f26",
+        "version_control.conflict_marker.theirs": "#60cdff26",
         "syntax": {
           "attribute": {
             "color": "#c4a7ff"
@@ -2061,12 +2320,10 @@
             "color": "#ffb86b"
           },
           "comment": {
-            "color": "#ffffff73",
-            "font_style": "italic"
+            "color": "#8a8f98"
           },
           "comment.doc": {
-            "color": "#ffffff73",
-            "font_style": "italic"
+            "color": "#8a8f98"
           },
           "constant": {
             "color": "#ffb86b"
@@ -2190,6 +2447,22 @@
             "color": "#6fe3c8"
           }
         },
+        "vim.normal.background": "#60cdff",
+        "vim.normal.foreground": "#000000e6",
+        "vim.helix_normal.background": "#60cdff",
+        "vim.helix_normal.foreground": "#000000e6",
+        "vim.insert.background": "#6ccb5f",
+        "vim.insert.foreground": "#000000e6",
+        "vim.replace.background": "#ff99a4",
+        "vim.replace.foreground": "#000000e6",
+        "vim.visual.background": "#f28fad",
+        "vim.visual.foreground": "#000000e6",
+        "vim.visual_line.background": "#f28fad",
+        "vim.visual_line.foreground": "#000000e6",
+        "vim.visual_block.background": "#f28fad",
+        "vim.visual_block.foreground": "#000000e6",
+        "vim.helix_select.background": "#f28fad",
+        "vim.helix_select.foreground": "#000000e6",
         "terminal.ansi.black": "#3b3b3b",
         "terminal.ansi.dim_black": "#3b3b3b",
         "terminal.ansi.red": "#ff8a8a",
@@ -2271,9 +2544,9 @@
         "background.appearance": "blurred",
         "background": "#f3f3f355",
         "surface.background": "#00000000",
-        "elevated_surface.background": "#f9f9f9f5",
+        "elevated_surface.background": "#f9f9f9",
         "panel.background": "#00000000",
-        "panel.overlay_background": "#f9f9f9f5",
+        "panel.overlay_background": "#f9f9f9",
         "panel.focused_border": "#005fb8",
         "panel.indent_guide": "#0000000f",
         "panel.indent_guide_active": "#00000029",
@@ -2374,8 +2647,33 @@
             "cursor": "#0e7c6b",
             "background": "#0e7c6b",
             "selection": "#0e7c6b3d"
+          },
+          {
+            "cursor": "#7041c2",
+            "background": "#7041c2",
+            "selection": "#7041c23d"
+          },
+          {
+            "cursor": "#9d5d00",
+            "background": "#9d5d00",
+            "selection": "#9d5d003d"
+          },
+          {
+            "cursor": "#c42b1c",
+            "background": "#c42b1c",
+            "selection": "#c42b1c3d"
           }
         ],
+        "accents": [
+          "#005fb8",
+          "#7041c2",
+          "#b4236b",
+          "#a65400",
+          "#0e7c6b",
+          "#3b7d16"
+        ],
+        "version_control.conflict_marker.ours": "#0f7b0f1f",
+        "version_control.conflict_marker.theirs": "#005fb81f",
         "syntax": {
           "attribute": {
             "color": "#7041c2"
@@ -2384,12 +2682,10 @@
             "color": "#a65400"
           },
           "comment": {
-            "color": "#00000080",
-            "font_style": "italic"
+            "color": "#6b7079"
           },
           "comment.doc": {
-            "color": "#00000080",
-            "font_style": "italic"
+            "color": "#6b7079"
           },
           "constant": {
             "color": "#a65400"
@@ -2513,6 +2809,22 @@
             "color": "#0e7c6b"
           }
         },
+        "vim.normal.background": "#005fb8",
+        "vim.normal.foreground": "#ffffff",
+        "vim.helix_normal.background": "#005fb8",
+        "vim.helix_normal.foreground": "#ffffff",
+        "vim.insert.background": "#0f7b0f",
+        "vim.insert.foreground": "#ffffff",
+        "vim.replace.background": "#c42b1c",
+        "vim.replace.foreground": "#ffffff",
+        "vim.visual.background": "#b4236b",
+        "vim.visual.foreground": "#ffffff",
+        "vim.visual_line.background": "#b4236b",
+        "vim.visual_line.foreground": "#ffffff",
+        "vim.visual_block.background": "#b4236b",
+        "vim.visual_block.foreground": "#ffffff",
+        "vim.helix_select.background": "#b4236b",
+        "vim.helix_select.foreground": "#ffffff",
         "terminal.ansi.black": "#1f1f1f",
         "terminal.ansi.dim_black": "#1f1f1f",
         "terminal.ansi.red": "#c42b1c",
@@ -2594,9 +2906,9 @@
         "background.appearance": "blurred",
         "background": "#1c1e20a6",
         "surface.background": "#00000000",
-        "elevated_surface.background": "#2c2c2cf5",
+        "elevated_surface.background": "#2c2c2c",
         "panel.background": "#00000000",
-        "panel.overlay_background": "#2c2c2cf5",
+        "panel.overlay_background": "#2c2c2c",
         "panel.focused_border": "#60cdff",
         "panel.indent_guide": "#ffffff14",
         "panel.indent_guide_active": "#ffffff2e",
@@ -2697,8 +3009,33 @@
             "cursor": "#6fe3c8",
             "background": "#6fe3c8",
             "selection": "#6fe3c83d"
+          },
+          {
+            "cursor": "#c4a7ff",
+            "background": "#c4a7ff",
+            "selection": "#c4a7ff3d"
+          },
+          {
+            "cursor": "#fce100",
+            "background": "#fce100",
+            "selection": "#fce1003d"
+          },
+          {
+            "cursor": "#ff99a4",
+            "background": "#ff99a4",
+            "selection": "#ff99a43d"
           }
         ],
+        "accents": [
+          "#60cdff",
+          "#c4a7ff",
+          "#f28fad",
+          "#ffb86b",
+          "#6fe3c8",
+          "#a8e07a"
+        ],
+        "version_control.conflict_marker.ours": "#6ccb5f26",
+        "version_control.conflict_marker.theirs": "#60cdff26",
         "syntax": {
           "attribute": {
             "color": "#c4a7ff"
@@ -2707,12 +3044,10 @@
             "color": "#ffb86b"
           },
           "comment": {
-            "color": "#ffffff73",
-            "font_style": "italic"
+            "color": "#8a8f98"
           },
           "comment.doc": {
-            "color": "#ffffff73",
-            "font_style": "italic"
+            "color": "#8a8f98"
           },
           "constant": {
             "color": "#ffb86b"
@@ -2836,6 +3171,22 @@
             "color": "#6fe3c8"
           }
         },
+        "vim.normal.background": "#60cdff",
+        "vim.normal.foreground": "#000000e6",
+        "vim.helix_normal.background": "#60cdff",
+        "vim.helix_normal.foreground": "#000000e6",
+        "vim.insert.background": "#6ccb5f",
+        "vim.insert.foreground": "#000000e6",
+        "vim.replace.background": "#ff99a4",
+        "vim.replace.foreground": "#000000e6",
+        "vim.visual.background": "#f28fad",
+        "vim.visual.foreground": "#000000e6",
+        "vim.visual_line.background": "#f28fad",
+        "vim.visual_line.foreground": "#000000e6",
+        "vim.visual_block.background": "#f28fad",
+        "vim.visual_block.foreground": "#000000e6",
+        "vim.helix_select.background": "#f28fad",
+        "vim.helix_select.foreground": "#000000e6",
         "terminal.ansi.black": "#3b3b3b",
         "terminal.ansi.dim_black": "#3b3b3b",
         "terminal.ansi.red": "#ff8a8a",
@@ -2917,9 +3268,9 @@
         "background.appearance": "blurred",
         "background": "#f3f3f3b8",
         "surface.background": "#00000000",
-        "elevated_surface.background": "#f9f9f9f5",
+        "elevated_surface.background": "#f9f9f9",
         "panel.background": "#00000000",
-        "panel.overlay_background": "#f9f9f9f5",
+        "panel.overlay_background": "#f9f9f9",
         "panel.focused_border": "#005fb8",
         "panel.indent_guide": "#0000000f",
         "panel.indent_guide_active": "#00000029",
@@ -3020,8 +3371,33 @@
             "cursor": "#0e7c6b",
             "background": "#0e7c6b",
             "selection": "#0e7c6b3d"
+          },
+          {
+            "cursor": "#7041c2",
+            "background": "#7041c2",
+            "selection": "#7041c23d"
+          },
+          {
+            "cursor": "#9d5d00",
+            "background": "#9d5d00",
+            "selection": "#9d5d003d"
+          },
+          {
+            "cursor": "#c42b1c",
+            "background": "#c42b1c",
+            "selection": "#c42b1c3d"
           }
         ],
+        "accents": [
+          "#005fb8",
+          "#7041c2",
+          "#b4236b",
+          "#a65400",
+          "#0e7c6b",
+          "#3b7d16"
+        ],
+        "version_control.conflict_marker.ours": "#0f7b0f1f",
+        "version_control.conflict_marker.theirs": "#005fb81f",
         "syntax": {
           "attribute": {
             "color": "#7041c2"
@@ -3030,12 +3406,10 @@
             "color": "#a65400"
           },
           "comment": {
-            "color": "#00000080",
-            "font_style": "italic"
+            "color": "#6b7079"
           },
           "comment.doc": {
-            "color": "#00000080",
-            "font_style": "italic"
+            "color": "#6b7079"
           },
           "constant": {
             "color": "#a65400"
@@ -3159,6 +3533,22 @@
             "color": "#0e7c6b"
           }
         },
+        "vim.normal.background": "#005fb8",
+        "vim.normal.foreground": "#ffffff",
+        "vim.helix_normal.background": "#005fb8",
+        "vim.helix_normal.foreground": "#ffffff",
+        "vim.insert.background": "#0f7b0f",
+        "vim.insert.foreground": "#ffffff",
+        "vim.replace.background": "#c42b1c",
+        "vim.replace.foreground": "#ffffff",
+        "vim.visual.background": "#b4236b",
+        "vim.visual.foreground": "#ffffff",
+        "vim.visual_line.background": "#b4236b",
+        "vim.visual_line.foreground": "#ffffff",
+        "vim.visual_block.background": "#b4236b",
+        "vim.visual_block.foreground": "#ffffff",
+        "vim.helix_select.background": "#b4236b",
+        "vim.helix_select.foreground": "#ffffff",
         "terminal.ansi.black": "#1f1f1f",
         "terminal.ansi.dim_black": "#1f1f1f",
         "terminal.ansi.red": "#c42b1c",
@@ -3343,8 +3733,33 @@
             "cursor": "#6fe3c8",
             "background": "#6fe3c8",
             "selection": "#6fe3c83d"
+          },
+          {
+            "cursor": "#c4a7ff",
+            "background": "#c4a7ff",
+            "selection": "#c4a7ff3d"
+          },
+          {
+            "cursor": "#fce100",
+            "background": "#fce100",
+            "selection": "#fce1003d"
+          },
+          {
+            "cursor": "#ff99a4",
+            "background": "#ff99a4",
+            "selection": "#ff99a43d"
           }
         ],
+        "accents": [
+          "#60cdff",
+          "#c4a7ff",
+          "#f28fad",
+          "#ffb86b",
+          "#6fe3c8",
+          "#a8e07a"
+        ],
+        "version_control.conflict_marker.ours": "#6ccb5f26",
+        "version_control.conflict_marker.theirs": "#60cdff26",
         "syntax": {
           "attribute": {
             "color": "#c4a7ff"
@@ -3353,12 +3768,10 @@
             "color": "#ffb86b"
           },
           "comment": {
-            "color": "#ffffff73",
-            "font_style": "italic"
+            "color": "#8a8f98"
           },
           "comment.doc": {
-            "color": "#ffffff73",
-            "font_style": "italic"
+            "color": "#8a8f98"
           },
           "constant": {
             "color": "#ffb86b"
@@ -3482,6 +3895,22 @@
             "color": "#6fe3c8"
           }
         },
+        "vim.normal.background": "#60cdff",
+        "vim.normal.foreground": "#000000e6",
+        "vim.helix_normal.background": "#60cdff",
+        "vim.helix_normal.foreground": "#000000e6",
+        "vim.insert.background": "#6ccb5f",
+        "vim.insert.foreground": "#000000e6",
+        "vim.replace.background": "#ff99a4",
+        "vim.replace.foreground": "#000000e6",
+        "vim.visual.background": "#f28fad",
+        "vim.visual.foreground": "#000000e6",
+        "vim.visual_line.background": "#f28fad",
+        "vim.visual_line.foreground": "#000000e6",
+        "vim.visual_block.background": "#f28fad",
+        "vim.visual_block.foreground": "#000000e6",
+        "vim.helix_select.background": "#f28fad",
+        "vim.helix_select.foreground": "#000000e6",
         "terminal.ansi.black": "#3b3b3b",
         "terminal.ansi.dim_black": "#3b3b3b",
         "terminal.ansi.red": "#ff8a8a",
@@ -3666,8 +4095,33 @@
             "cursor": "#0e7c6b",
             "background": "#0e7c6b",
             "selection": "#0e7c6b3d"
+          },
+          {
+            "cursor": "#7041c2",
+            "background": "#7041c2",
+            "selection": "#7041c23d"
+          },
+          {
+            "cursor": "#9d5d00",
+            "background": "#9d5d00",
+            "selection": "#9d5d003d"
+          },
+          {
+            "cursor": "#c42b1c",
+            "background": "#c42b1c",
+            "selection": "#c42b1c3d"
           }
         ],
+        "accents": [
+          "#005fb8",
+          "#7041c2",
+          "#b4236b",
+          "#a65400",
+          "#0e7c6b",
+          "#3b7d16"
+        ],
+        "version_control.conflict_marker.ours": "#0f7b0f1f",
+        "version_control.conflict_marker.theirs": "#005fb81f",
         "syntax": {
           "attribute": {
             "color": "#7041c2"
@@ -3676,12 +4130,10 @@
             "color": "#a65400"
           },
           "comment": {
-            "color": "#00000080",
-            "font_style": "italic"
+            "color": "#6b7079"
           },
           "comment.doc": {
-            "color": "#00000080",
-            "font_style": "italic"
+            "color": "#6b7079"
           },
           "constant": {
             "color": "#a65400"
@@ -3805,6 +4257,22 @@
             "color": "#0e7c6b"
           }
         },
+        "vim.normal.background": "#005fb8",
+        "vim.normal.foreground": "#ffffff",
+        "vim.helix_normal.background": "#005fb8",
+        "vim.helix_normal.foreground": "#ffffff",
+        "vim.insert.background": "#0f7b0f",
+        "vim.insert.foreground": "#ffffff",
+        "vim.replace.background": "#c42b1c",
+        "vim.replace.foreground": "#ffffff",
+        "vim.visual.background": "#b4236b",
+        "vim.visual.foreground": "#ffffff",
+        "vim.visual_line.background": "#b4236b",
+        "vim.visual_line.foreground": "#ffffff",
+        "vim.visual_block.background": "#b4236b",
+        "vim.visual_block.foreground": "#ffffff",
+        "vim.helix_select.background": "#b4236b",
+        "vim.helix_select.foreground": "#ffffff",
         "terminal.ansi.black": "#1f1f1f",
         "terminal.ansi.dim_black": "#1f1f1f",
         "terminal.ansi.red": "#c42b1c",

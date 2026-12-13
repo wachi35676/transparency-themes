@@ -8,6 +8,7 @@ The tints match the desktop apps these materials come from (Glass and Frosted ar
 """
 
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -46,8 +47,7 @@ DARK = {
     "selected": "#ffffff1a",
     "stroke": "#ffffff14",
     "stroke.strong": "#ffffff2e",
-    "popup": "#2c2c2cf5",
-    "popup.solid": "#2c2c2c",
+    "popup": "#2c2c2c",
     "card": "#ffffff0d",
     "line": "#ffffff08",
     "red": "#ff99a4",
@@ -64,6 +64,9 @@ DARK = {
     "blue.fill": "#60cdff26",
     "cursor": "#60cdff",
     "selection": "#60cdff3d",
+    "on.color": "#000000e6",
+    "players": ["#f28fad", "#6ccb5f", "#ffb86b", "#6fe3c8", "#c4a7ff", "#fce100", "#ff99a4"],
+    "accents": ["#60cdff", "#c4a7ff", "#f28fad", "#ffb86b", "#6fe3c8", "#a8e07a"],
     "terminal": {
         "black": "#3b3b3b", "red": "#ff8a8a", "green": "#8fdc72", "yellow": "#f5d76e",
         "blue": "#6cb8ff", "magenta": "#e59ff2", "cyan": "#6fe3c8", "white": "#d6d6d6",
@@ -78,7 +81,7 @@ DARK = {
         "string": "#a8e07a",
         "number": "#ffb86b",
         "constant": "#ffb86b",
-        "comment": "#ffffff73",
+        "comment": "#8a8f98",
         "variable": "#ffffffe6",
         "property": "#c9d7ff",
         "parameter": "#ffd9b0",
@@ -104,8 +107,7 @@ LIGHT = {
     "selected": "#00000012",
     "stroke": "#0000000f",
     "stroke.strong": "#00000029",
-    "popup": "#f9f9f9f5",
-    "popup.solid": "#f9f9f9",
+    "popup": "#f9f9f9",
     "card": "#ffffff80",
     "line": "#00000008",
     "red": "#c42b1c",
@@ -122,6 +124,9 @@ LIGHT = {
     "blue.fill": "#005fb81f",
     "cursor": "#005fb8",
     "selection": "#005fb833",
+    "on.color": "#ffffff",
+    "players": ["#b4236b", "#0f7b0f", "#a65400", "#0e7c6b", "#7041c2", "#9d5d00", "#c42b1c"],
+    "accents": ["#005fb8", "#7041c2", "#b4236b", "#a65400", "#0e7c6b", "#3b7d16"],
     "terminal": {
         "black": "#1f1f1f", "red": "#c42b1c", "green": "#0f7b0f", "yellow": "#9d5d00",
         "blue": "#005fb8", "magenta": "#9a2b8f", "cyan": "#0e7c6b", "white": "#8a8a8a",
@@ -136,7 +141,7 @@ LIGHT = {
         "string": "#3b7d16",
         "number": "#a65400",
         "constant": "#a65400",
-        "comment": "#00000080",
+        "comment": "#6b7079",
         "variable": "#000000e6",
         "property": "#2d4aa8",
         "parameter": "#8a4b00",
@@ -164,8 +169,8 @@ def syntax(p):
     return {
         "attribute": c(s["attribute"]),
         "boolean": c(s["constant"]),
-        "comment": c(s["comment"], italic=True),
-        "comment.doc": c(s["comment"], italic=True),
+        "comment": c(s["comment"]),
+        "comment.doc": c(s["comment"]),
         "constant": c(s["constant"]),
         "constructor": c(s["type"]),
         "embedded": c(s["variable"]),
@@ -212,8 +217,8 @@ def style(p, appearance, tint, opaque):
     # In see-through themes, only the window background carries the tint. Everything laid on top
     # stays clear (or a faint fill), so layers don't stack into a darker block.
     surface = tint if opaque else CLEAR
-    # Menus, popovers and the command palette float over text, so they stay near-opaque.
-    popup = p["popup.solid"] if opaque else p["popup"]
+    # Menus, popovers and the command palette float over code, so they are always opaque.
+    popup = p["popup"]
     t = p["terminal"]
     s = {
         "background.appearance": appearance,
@@ -297,15 +302,26 @@ def style(p, appearance, tint, opaque):
         "terminal.dim_foreground": p["text.muted"],
         "link_text.hover": p["accent"],
         "debugger.accent": p["red"],
-        "players": [
-            {"cursor": p["cursor"], "background": p["cursor"], "selection": p["selection"]},
-            {"cursor": p["magenta"], "background": p["magenta"], "selection": p["magenta"] + "3d"},
-            {"cursor": p["green"], "background": p["green"], "selection": p["green"] + "3d"},
-            {"cursor": p["orange"], "background": p["orange"], "selection": p["orange"] + "3d"},
-            {"cursor": p["cyan"], "background": p["cyan"], "selection": p["cyan"] + "3d"},
+        # The first player is you; the rest are collaborators.
+        "players": [{"cursor": p["cursor"], "background": p["cursor"], "selection": p["selection"]}]
+        + [
+            {"cursor": c, "background": c, "selection": c + "3d"}
+            for c in p["players"]
         ],
+        # Rainbow brackets and indent guides, by nesting level.
+        "accents": p["accents"],
+        "version_control.conflict_marker.ours": p["green.fill"],
+        "version_control.conflict_marker.theirs": p["blue.fill"],
         "syntax": syntax(p),
     }
+    # Vim and Helix mode badges in the status bar.
+    for mode, color in [
+        ("normal", "blue"), ("helix_normal", "blue"), ("insert", "green"), ("replace", "red"),
+        ("visual", "magenta"), ("visual_line", "magenta"), ("visual_block", "magenta"),
+        ("helix_select", "magenta"),
+    ]:
+        s[f"vim.{mode}.background"] = p[color]
+        s[f"vim.{mode}.foreground"] = p["on.color"]
     for name, color in t.items():
         s[f"terminal.ansi.{name}"] = color
         if not name.startswith("bright_"):
@@ -340,7 +356,7 @@ def style(p, appearance, tint, opaque):
     return s
 
 
-def build():
+def build(check=False):
     themes = []
     for name, appearance, dark_tint, light_tint in MATERIALS:
         opaque = appearance == "opaque"
@@ -356,10 +372,17 @@ def build():
         "author": "Muhammad Wasif Ali Wasif",
         "themes": themes,
     }
+    text = json.dumps(family, indent=2) + "\n"
+    if check:
+        # CI: the committed theme file must be exactly what this script produces.
+        if not OUT.exists() or OUT.read_text(encoding="utf-8") != text:
+            sys.exit(f"{OUT.relative_to(ROOT)} is out of date: run python tools/build.py and commit it")
+        print(f"{OUT.relative_to(ROOT)} is up to date ({len(themes)} themes)")
+        return
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(family, indent=2) + "\n", encoding="utf-8")
+    OUT.write_text(text, encoding="utf-8", newline="\n")
     print(f"wrote {len(themes)} themes to {OUT.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
-    build()
+    build(check="--check" in sys.argv)

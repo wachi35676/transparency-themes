@@ -1,0 +1,18 @@
+name: Check themes
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # The theme file is generated: fail if someone edited it by hand or forgot to rebuild.
+      - name: Theme file matches tools/build.py
+        run: python tools/build.py --check
