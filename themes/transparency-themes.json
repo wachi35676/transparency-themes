@@ -4,7 +4,7 @@
   "author": "Muhammad Wasif Ali Wasif",
   "themes": [
     {
-      "name": "Mica Dark",
+      "name": "Transparency Mica Dark",
       "appearance": "dark",
       "style": {
         "background.appearance": "mica_backdrop",
@@ -327,7 +327,7 @@
       }
     },
     {
-      "name": "Mica Light",
+      "name": "Transparency Mica Light",
       "appearance": "light",
       "style": {
         "background.appearance": "mica_backdrop",
@@ -650,7 +650,7 @@
       }
     },
     {
-      "name": "Mica Alt Dark",
+      "name": "Transparency Mica Alt Dark",
       "appearance": "dark",
       "style": {
         "background.appearance": "mica_alt_backdrop",
@@ -973,7 +973,7 @@
       }
     },
     {
-      "name": "Mica Alt Light",
+      "name": "Transparency Mica Alt Light",
       "appearance": "light",
       "style": {
         "background.appearance": "mica_alt_backdrop",
@@ -1296,7 +1296,7 @@
       }
     },
     {
-      "name": "Acrylic Dark",
+      "name": "Transparency Acrylic Dark",
       "appearance": "dark",
       "style": {
         "background.appearance": "blurred",
@@ -1619,7 +1619,7 @@
       }
     },
     {
-      "name": "Acrylic Light",
+      "name": "Transparency Acrylic Light",
       "appearance": "light",
       "style": {
         "background.appearance": "blurred",
@@ -1942,7 +1942,7 @@
       }
     },
     {
-      "name": "Glass Dark",
+      "name": "Transparency Glass Dark",
       "appearance": "dark",
       "style": {
         "background.appearance": "blurred",
@@ -2265,7 +2265,7 @@
       }
     },
     {
-      "name": "Glass Light",
+      "name": "Transparency Glass Light",
       "appearance": "light",
       "style": {
         "background.appearance": "blurred",
@@ -2588,7 +2588,7 @@
       }
     },
     {
-      "name": "Frosted Dark",
+      "name": "Transparency Frosted Dark",
       "appearance": "dark",
       "style": {
         "background.appearance": "blurred",
@@ -2911,7 +2911,7 @@
       }
     },
     {
-      "name": "Frosted Light",
+      "name": "Transparency Frosted Light",
       "appearance": "light",
       "style": {
         "background.appearance": "blurred",
@@ -3234,7 +3234,7 @@
       }
     },
     {
-      "name": "Solid Dark",
+      "name": "Transparency Solid Dark",
       "appearance": "dark",
       "style": {
         "background.appearance": "opaque",
@@ -3557,7 +3557,7 @@
       }
     },
     {
-      "name": "Solid Light",
+      "name": "Transparency Solid Light",
       "appearance": "light",
       "style": {
         "background.appearance": "opaque",

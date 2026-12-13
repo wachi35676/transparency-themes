@@ -17,7 +17,8 @@ stay readable on a moving background.
 ## Install
 
 Open the Extensions page in Zed, search for **Transparency Themes** and install it. Then open the
-theme selector (`theme selector: toggle`) and pick one, for example *Frosted Dark*.
+theme selector (`theme selector: toggle`) and pick one, for example *Transparency Frosted Dark*.
+Every theme is named *Transparency*, then the effect, then *Dark* or *Light*.
 
 ## Good to know
 

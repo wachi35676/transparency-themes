@@ -346,7 +346,7 @@ def build():
         opaque = appearance == "opaque"
         for mode, palette, tint in [("Dark", DARK, dark_tint), ("Light", LIGHT, light_tint)]:
             themes.append({
-                "name": f"{name} {mode}",
+                "name": f"Transparency {name} {mode}",
                 "appearance": mode.lower(),
                 "style": style(palette, appearance, tint, opaque),
             })
