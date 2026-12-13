@@ -1,4 +1,4 @@
-"""Builds themes/transparency-themes.json: six Windows backdrop materials, each in dark and light.
+"""Builds themes/transparency-themes.json: Windows backdrop materials, each in dark and light.
 
 Run from the repository root:  python tools/build.py
 
@@ -22,14 +22,22 @@ OUT = ROOT / "themes" / "transparency-themes.json"
 # Windows colour setting, not from the theme, so they get a thin tint that keeps text readable when
 # the two disagree.
 # Acrylic cannot be requested by a theme, so it is a blur with a tint close to Windows' Acrylic.
-MATERIALS = [
+MICA = [
     ("Mica", "mica_backdrop", "#20202033", "#f3f3f340"),
     ("Mica Alt", "mica_alt_backdrop", "#20202033", "#f3f3f340"),
+]
+MATERIALS = [
     ("Acrylic", "blurred", "#2c2c2c8c", "#fcfcfca6"),
     ("Glass", "blurred", "#1c1e2040", "#f3f3f355"),
     ("Frosted", "blurred", "#1c1e20a6", "#f3f3f3b8"),
     ("Solid", "opaque", "#202020", "#f3f3f3"),
 ]
+
+# Zed reads mica_backdrop and mica_alt_backdrop since September 2026, but the zed-extension tool that
+# the extension registry checks themes with is older and rejects them, so a theme file containing
+# them cannot be published yet. Turn this on once the registry's tool accepts them.
+# Locally, `python tools/build.py --mica` writes all six materials for trying them in Zed.
+INCLUDE_MICA = False
 
 CLEAR = "#00000000"
 
@@ -356,9 +364,9 @@ def style(p, appearance, tint, opaque):
     return s
 
 
-def build(check=False):
+def build(check=False, mica=INCLUDE_MICA):
     themes = []
-    for name, appearance, dark_tint, light_tint in MATERIALS:
+    for name, appearance, dark_tint, light_tint in (MICA if mica else []) + MATERIALS:
         opaque = appearance == "opaque"
         for mode, palette, tint in [("Dark", DARK, dark_tint), ("Light", LIGHT, light_tint)]:
             themes.append({
@@ -385,4 +393,4 @@ def build(check=False):
 
 
 if __name__ == "__main__":
-    build(check="--check" in sys.argv)
+    build(check="--check" in sys.argv, mica=INCLUDE_MICA or "--mica" in sys.argv)
