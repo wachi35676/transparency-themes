@@ -1,0 +1,7 @@
+id = "transparency-themes"
+name = "Transparency Themes"
+version = "0.1.0"
+schema_version = 1
+authors = ["Muhammad Wasif Ali Wasif"]
+description = "Windows backdrop materials for Zed: Mica, Mica Alt, Acrylic, Glass, Frosted and Solid, each in dark and light."
+repository = "https://github.com/wachi35676/transparency-themes"
